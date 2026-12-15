@@ -35,10 +35,10 @@ Add a `LICENSE` file for your own Nix files.
 |------------------------|----------------------------------------------|
 | `flake.nix`            | loads the pins and every file in `nix/`      |
 | `.tack/`               | what to download, and the exact commits      |
-| `nix/_project.nix`     | names the program                            |
-| `nix/_package.nix`     | how to build it                              |
-| `nix/package.nix`      | `packages`, `checks`, `overlays.default`     |
-| `nix/modules.nix`      | `programs.<name>.enable`                     |
+| `nix/<package>/_project.nix`     | names the program                            |
+| `nix/<package>/_package.nix`     | how to build it                              |
+| `nix/<package>/package.nix`      | `packages`, `checks`, `overlays.default`     |
+| `nix/<package>/modules.nix`      | `programs.<name>.enable`                     |
 | `nix/devshell.nix`     | dev shell                                    |
 | `nix/formatter.nix`    | `nix fmt`                                    |
 | `nix/parts.nix`        | supported systems                            |
