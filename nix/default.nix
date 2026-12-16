@@ -2,10 +2,7 @@
 {
   flake = {
     # `homeModules.default` brings in the module; it is still off until enabled.
-    homeModules = {
-      default = self.modules.homeManager.package-example;
-      package-example = self.modules.homeManager.package-example;
-    };
+    homeModules.default = self.modules.homeManager.package-example;
 
     # Use it as `package = pkgs.package-example` once the overlay is applied.
     overlays.default = final: _prev: {
